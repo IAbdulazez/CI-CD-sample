@@ -8,7 +8,7 @@ on:
 
 jobs:
   lint-and-test:
-    
+    runs-on: ubuntu-latest
 
     steps:
       # 1. Checkout repository
@@ -30,4 +30,4 @@ jobs:
 
       # 5. Run Ruff lint
       - name: Run lint
-        run: ruff check 
+        run: ruff check .
